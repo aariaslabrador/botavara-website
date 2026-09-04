@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { site } from '../data/site'
 import type { Lang } from '../i18n/types'
 import { useLanguage } from '../i18n/useLanguage'
-import { waLink } from '../lib/whatsapp'
 
 function LangToggle({ lang, setLang }: { lang: Lang; setLang: (lang: Lang) => void }) {
   return (
@@ -78,7 +77,7 @@ export default function Navbar() {
             <LangToggle lang={lang} setLang={setLang} />
           </div>
           <a
-            href={waLink(t.reservations.waDefault)}
+            href={site.qamarero}
             target="_blank"
             rel="noreferrer"
             className={`border px-5 py-2 text-xs font-semibold uppercase tracking-[0.15em] transition-colors ${
@@ -126,7 +125,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href={waLink(t.reservations.waDefault)}
+            href={site.qamarero}
             target="_blank"
             rel="noreferrer"
             onClick={() => setOpen(false)}

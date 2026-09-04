@@ -1,6 +1,6 @@
 export type Lang = 'es' | 'en'
 
-export type MenuItemText = { name: string }
+export type MenuItemText = { name: string; description?: string }
 
 export type Dictionary = {
   nav: {
@@ -32,6 +32,7 @@ export type Dictionary = {
     lead: string
     categories: Record<keyof typeof import('../data/site').menuPrices, string>
     items: Record<string, MenuItemText>
+    fullMenuCta: string
   }
   events: {
     eyebrow: string
@@ -67,6 +68,7 @@ export type Dictionary = {
     eyebrow: string
     title: string
     lead: string
+    qamareroCta: string
     whatsappCta: string
     instagramCta: string
     form: {

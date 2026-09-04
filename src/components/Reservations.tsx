@@ -24,7 +24,16 @@ export default function Reservations() {
           <h2 className="mt-4 font-display text-4xl text-ink sm:text-5xl">{t.reservations.title}</h2>
           <p className="mt-5 max-w-md text-ink-soft/80">{t.reservations.lead}</p>
 
-          <div className="mt-8 space-y-3">
+          <a
+            href={site.qamarero}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-8 inline-block bg-ink px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-paper transition-colors hover:bg-accent"
+          >
+            {t.reservations.qamareroCta} →
+          </a>
+
+          <div className="mt-6 space-y-3">
             <a
               href={waLink(t.reservations.waDefault)}
               target="_blank"

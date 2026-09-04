@@ -2,7 +2,6 @@ import HorizonMark from './HorizonMark'
 import Reveal from './Reveal'
 import { site } from '../data/site'
 import { useLanguage } from '../i18n/useLanguage'
-import { waLink } from '../lib/whatsapp'
 
 export default function Hero() {
   const { t } = useLanguage()
@@ -38,7 +37,7 @@ export default function Hero() {
         <Reveal delay={300}>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
             <a
-              href={waLink(t.reservations.waDefault)}
+              href={site.qamarero}
               target="_blank"
               rel="noreferrer"
               className="border border-paper px-7 py-3 text-center text-xs font-semibold uppercase tracking-[0.2em] text-paper transition-colors hover:border-accent hover:text-accent-soft"

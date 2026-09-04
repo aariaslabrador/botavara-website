@@ -8,38 +8,32 @@ export const site = {
   instagram: 'https://www.instagram.com/botavara_cordoba',
   tripadvisor:
     'https://www.tripadvisor.com/Restaurant_Review-g1125888-d25360038-Reviews-Botavara_Terraza_Club_Nautico-Almodovar_del_Rio_Province_of_Cordoba_Andalucia.html',
+  // Carta digital y reservas en línea (Qamarero) — canal de reserva principal.
+  qamarero: 'https://r.qamarero.com/botavara',
   address: 'Embalse de la Breña II, Parcela 13 · 14720 Almodóvar del Río, Córdoba',
   mapsQuery: 'Botavara Terraza Club Náutico, Embalse de la Breña II, Almodóvar del Río',
   rating: { value: 4.6, ranking: 4, of: 18 },
 }
 
 export const hours = [
-  { days: { es: 'Lunes a viernes', en: 'Monday to Friday' }, time: '11:00 – 14:00 / 16:00 – 20:00' },
-  { days: { es: 'Sábados y domingos', en: 'Saturday & Sunday' }, time: '10:30 – 17:00' },
+  { days: { es: 'Lunes a jueves', en: 'Monday to Thursday' }, time: '19:00 – 02:00' },
+  { days: { es: 'Viernes y sábado', en: 'Friday & Saturday' }, time: '12:00 – 02:00' },
+  { days: { es: 'Domingo', en: 'Sunday' }, time: '12:00 – 01:00' },
 ]
 
+// Selección de la carta real (fuente: carta digital Qamarero). No es la carta
+// completa — se amplía a medida que se confirman más categorías y platos.
 export const menuPrices = {
-  'para-compartir': [
-    { key: 'iberic-cheese', price: 18 },
-    { key: 'berenjenas', price: 9 },
-    { key: 'salmorejo', price: 8 },
-    { key: 'croquetas', price: 10 },
+  parrilla: [
+    { key: 'pan-brasa', price: 1.2 },
+    { key: 'pan-ajo-brasa', price: 1.5 },
+    { key: 'provolone', price: 10 },
+    { key: 'papas-arrugadas', price: 8 },
+    { key: 'morcilla-cebolla', price: 8.5 },
+    { key: 'chorizo-criollo', price: 9.5 },
   ],
-  brasa: [
-    { key: 'secreto', price: 17 },
-    { key: 'costilla', price: 16 },
-    { key: 'pollo', price: 14 },
-    { key: 'chuleton', price: 32 },
-  ],
-  mar: [
-    { key: 'espetos', price: 12 },
-    { key: 'arroz', price: 16 },
-    { key: 'pulpo', price: 19 },
-  ],
-  cocteles: [
-    { key: 'sunset', price: 9 },
-    { key: 'gintonic', price: 10 },
-    { key: 'tinto-verano', price: 6 },
-    { key: 'vermut', price: 7 },
+  cocina: [
+    { key: 'empanada-criolla', price: 4 },
+    { key: 'cachopo', price: 26 },
   ],
 }
