@@ -4,16 +4,15 @@
   --font-display: 'Fraunces', ui-serif, Georgia, serif;
   --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
 
-  --color-navy-950: #071b2e;
-  --color-navy-900: #0b2740;
-  --color-navy-800: #123a56;
-  --color-navy-700: #1a4d6d;
-  --color-teal-600: #0f5959;
-  --color-sun-500: #e98a4e;
-  --color-sun-400: #f2a35e;
-  --color-gold-500: #d9a441;
-  --color-sand-100: #f7f1e6;
-  --color-sand-50: #fbf7ef;
+  /* Paleta reducida: papel + tinta + un único acento cálido. */
+  --color-paper: #faf7f1;
+  --color-paper-dim: #f1ebdd;
+  --color-ink: #1b1811;
+  --color-ink-soft: #4a4438;
+  --color-line: rgba(27, 24, 17, 0.12);
+  --color-line-invert: rgba(250, 247, 241, 0.18);
+  --color-accent: #b3703f;
+  --color-accent-soft: #d9b48c;
 }
 
 html {
@@ -23,8 +22,9 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background-color: var(--color-sand-50);
-  color: var(--color-navy-900);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-weight: 400;
 }
 
 .font-display {
@@ -32,6 +32,20 @@ body {
 }
 
 ::selection {
-  background: var(--color-sun-400);
-  color: var(--color-navy-950);
+  background: var(--color-accent);
+  color: var(--color-paper);
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

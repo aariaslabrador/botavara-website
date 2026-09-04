@@ -1,12 +1,15 @@
+import { useLanguage } from '../i18n/useLanguage'
 import { waLink } from '../lib/whatsapp'
 
 export default function WhatsAppFab() {
+  const { t } = useLanguage()
+
   return (
     <a
-      href={waLink('¡Hola! Me gustaría reservar una mesa en Botavara.')}
+      href={waLink(t.reservations.waDefault)}
       target="_blank"
       rel="noreferrer"
-      aria-label="Reservar por WhatsApp"
+      aria-label={t.reservations.whatsappCta}
       className="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:-translate-y-0.5 hover:shadow-xl"
     >
       <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
