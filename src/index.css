@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Fraunces', ui-serif, Georgia, serif;
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+
+  /* Paleta reducida: papel + tinta + un único acento cálido. */
+  --color-paper: #faf7f1;
+  --color-paper-dim: #f1ebdd;
+  --color-ink: #1b1811;
+  --color-ink-soft: #4a4438;
+  --color-line: rgba(27, 24, 17, 0.12);
+  --color-line-invert: rgba(250, 247, 241, 0.18);
+  --color-accent: #b3703f;
+  --color-accent-soft: #d9b48c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-weight: 400;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-paper);
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
