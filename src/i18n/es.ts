@@ -33,7 +33,7 @@ const es: Dictionary = {
   },
   menu: {
     eyebrow: 'La carta',
-    title: 'Lo que sale de la brasa',
+    title: 'Nuestra cocina a la carta',
     lead: 'Una selección de nuestra carta. La carta completa y actualizada está en nuestra carta digital.',
     categories: {
       parrilla: 'Entrantes a la Parrilla',
@@ -53,7 +53,7 @@ const es: Dictionary = {
   },
   events: {
     eyebrow: 'Eventos privados',
-    title: 'Celebrá a lo grande en el club náutico',
+    title: 'Celebrá tu evento con nosotros',
     lead: 'Bodas, cumpleaños y eventos de empresa con la terraza y el atardecer como escenario. Diseñamos el evento a medida, desde un aperitivo íntimo hasta una celebración para grandes grupos.',
     items: [
       { title: 'Bodas y aniversarios', text: 'Ceremonias y celebraciones junto al agua, con menús personalizados.' },

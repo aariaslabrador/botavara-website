@@ -33,7 +33,7 @@ const en: Dictionary = {
   },
   menu: {
     eyebrow: 'The menu',
-    title: 'Straight off the grill',
+    title: 'Our à la carte kitchen',
     lead: 'A selection from our menu. The full, up-to-date menu is on our digital menu.',
     categories: {
       parrilla: 'Chargrilled Starters',
@@ -53,7 +53,7 @@ const en: Dictionary = {
   },
   events: {
     eyebrow: 'Private events',
-    title: 'Celebrate in style at the yacht club',
+    title: 'Celebrate your event with us',
     lead: 'Weddings, birthdays and corporate events with the terrace and the sunset as your backdrop. We tailor every event, from an intimate reception to a celebration for large groups.',
     items: [
       { title: 'Weddings & anniversaries', text: 'Ceremonies and celebrations by the water, with custom menus.' },
