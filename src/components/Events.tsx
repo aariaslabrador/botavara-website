@@ -1,6 +1,5 @@
 import Reveal from './Reveal'
 import { useLanguage } from '../i18n/useLanguage'
-import { waLink } from '../lib/whatsapp'
 
 export default function Events() {
   const { t } = useLanguage()
@@ -14,9 +13,7 @@ export default function Events() {
             <h2 className="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl">{t.events.title}</h2>
             <p className="mt-6 max-w-md text-paper/65">{t.events.lead}</p>
             <a
-              href={waLink(t.reservations.waDefault)}
-              target="_blank"
-              rel="noreferrer"
+              href="#reservas"
               className="mt-8 inline-block border border-paper/70 px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] transition-colors hover:border-accent hover:text-accent-soft"
             >
               {t.events.cta}

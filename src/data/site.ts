@@ -10,6 +10,9 @@ export const site = {
     'https://www.tripadvisor.com/Restaurant_Review-g1125888-d25360038-Reviews-Botavara_Terraza_Club_Nautico-Almodovar_del_Rio_Province_of_Cordoba_Andalucia.html',
   // Carta digital y reservas en línea (Qamarero) — canal de reserva principal.
   qamarero: 'https://r.qamarero.com/botavara',
+  contactEmail: 'botavaracordoba@gmail.com',
+  // Envío del formulario de eventos/consultas sin backend propio (FormSubmit).
+  formEndpoint: 'https://formsubmit.co/ajax/botavaracordoba@gmail.com',
   address: 'Embalse de la Breña II, Parcela 13 · 14720 Almodóvar del Río, Córdoba',
   mapsQuery: 'Botavara Terraza Club Náutico, Embalse de la Breña II, Almodóvar del Río',
   rating: { value: 4.6, ranking: 4, of: 18 },

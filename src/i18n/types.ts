@@ -71,18 +71,31 @@ export type Dictionary = {
     qamareroCta: string
     whatsappCta: string
     instagramCta: string
+    waDefault: string
+  }
+  inquiry: {
+    eyebrow: string
+    title: string
+    lead: string
     form: {
       name: string
       namePlaceholder: string
-      date: string
-      time: string
+      email: string
+      emailPlaceholder: string
+      phone: string
+      phonePlaceholder: string
+      reason: string
+      reasonOptions: { event: string; group: string; general: string; other: string }
       people: string
-      notes: string
-      notesPlaceholder: string
+      peoplePlaceholder: string
+      date: string
+      message: string
+      messagePlaceholder: string
       submit: string
+      sending: string
+      success: string
+      error: string
     }
-    waMessage: (data: { name: string; people: string; date: string; time: string; notes: string }) => string
-    waDefault: string
   }
   footer: {
     rights: string
