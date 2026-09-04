@@ -66,7 +66,7 @@ const es: Dictionary = {
     eyebrow: 'Ambiente',
     title: 'El lugar donde se pone el sol',
     lead: 'Vista previa del ambiente. Próximamente, fotografías reales de la terraza.',
-    linkLabel: 'nuestro Instagram',
+    linkLabel: 'Ver nuestro Instagram',
     items: [
       { title: 'Atardecer en el embalse', description: 'El sol cae sobre el agua justo frente a la terraza.' },
       { title: 'Terraza sobre el agua', description: 'Mesas al aire libre con vistas despejadas al club náutico.' },

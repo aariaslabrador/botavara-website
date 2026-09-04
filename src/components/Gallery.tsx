@@ -1,5 +1,6 @@
 import Reveal from './Reveal'
 import HorizonMark from './HorizonMark'
+import InstagramIcon from './InstagramIcon'
 import { site } from '../data/site'
 import { useLanguage } from '../i18n/useLanguage'
 
@@ -13,18 +14,16 @@ export default function Gallery() {
           <div className="max-w-xl">
             <p className="eyebrow">{t.gallery.eyebrow}</p>
             <h2 className="mt-4 font-display text-4xl text-ink sm:text-5xl">{t.gallery.title}</h2>
-            <p className="mt-4 text-ink-soft/80">
-              {t.gallery.lead}{' '}
-              <a
-                href={site.instagram}
-                target="_blank"
-                rel="noreferrer"
-                className="font-semibold text-accent underline underline-offset-4"
-              >
-                {t.gallery.linkLabel}
-              </a>
-              .
-            </p>
+            <p className="mt-4 text-ink-soft/80">{t.gallery.lead}</p>
+            <a
+              href={site.instagram}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.gallery.linkLabel}
+              className="mt-4 inline-flex text-ink-soft/80 transition-colors hover:text-accent"
+            >
+              <InstagramIcon className="h-6 w-6" />
+            </a>
           </div>
         </Reveal>
 

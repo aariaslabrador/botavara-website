@@ -66,7 +66,7 @@ const en: Dictionary = {
     eyebrow: 'Ambience',
     title: 'Where the sun goes down',
     lead: 'A preview of the atmosphere. Real photographs of the terrace coming soon.',
-    linkLabel: 'our Instagram',
+    linkLabel: 'View our Instagram',
     items: [
       { title: 'Sunset over the reservoir', description: 'The sun sets over the water right in front of the terrace.' },
       { title: 'Terrace on the water', description: 'Open-air tables with clear views over the yacht club.' },
