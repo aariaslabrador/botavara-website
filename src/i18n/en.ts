@@ -20,7 +20,7 @@ const en: Dictionary = {
   },
   concept: {
     eyebrow: 'Our concept',
-    title: 'Mediterranean cooking by the water',
+    title: 'Fresh produce, live fire',
     paragraphs: [
       'Botavara was born at the Yacht Club of the Breña II reservoir, in Almodóvar del Río, with a simple idea: fresh produce, chargrill done right, and the best views in Córdoba.',
       'Every day of the week we open our terrace for lunch, dinner and long afternoons, with soft music and the water as our backdrop.',
@@ -33,7 +33,7 @@ const en: Dictionary = {
   },
   menu: {
     eyebrow: 'The menu',
-    title: 'Flavours by the water',
+    title: 'Straight off the grill',
     lead: 'A selection from our menu. The full, up-to-date menu is on our digital menu.',
     categories: {
       parrilla: 'Chargrilled Starters',
@@ -53,7 +53,7 @@ const en: Dictionary = {
   },
   events: {
     eyebrow: 'Private events',
-    title: 'Celebrate by the water',
+    title: 'Celebrate in style at the yacht club',
     lead: 'Weddings, birthdays and corporate events with the terrace and the sunset as your backdrop. We tailor every event, from an intimate reception to a celebration for large groups.',
     items: [
       { title: 'Weddings & anniversaries', text: 'Ceremonies and celebrations by the water, with custom menus.' },

@@ -20,7 +20,7 @@ const es: Dictionary = {
   },
   concept: {
     eyebrow: 'Nuestro concepto',
-    title: 'Cocina mediterránea frente al agua',
+    title: 'Producto fresco y brasa viva',
     paragraphs: [
       'Botavara nace en el Club Náutico del Embalse de la Breña II, en Almodóvar del Río, con una idea simple: producto fresco, brasa bien hecha y las mejores vistas de Córdoba.',
       'De lunes a domingo abrimos nuestra terraza para comidas, cenas y sobremesas largas, con música suave y el agua como telón de fondo.',
@@ -33,7 +33,7 @@ const es: Dictionary = {
   },
   menu: {
     eyebrow: 'La carta',
-    title: 'Sabores frente al agua',
+    title: 'Lo que sale de la brasa',
     lead: 'Una selección de nuestra carta. La carta completa y actualizada está en nuestra carta digital.',
     categories: {
       parrilla: 'Entrantes a la Parrilla',
@@ -53,7 +53,7 @@ const es: Dictionary = {
   },
   events: {
     eyebrow: 'Eventos privados',
-    title: 'Celebra frente al agua',
+    title: 'Celebrá a lo grande en el club náutico',
     lead: 'Bodas, cumpleaños y eventos de empresa con la terraza y el atardecer como escenario. Diseñamos el evento a medida, desde un aperitivo íntimo hasta una celebración para grandes grupos.',
     items: [
       { title: 'Bodas y aniversarios', text: 'Ceremonias y celebraciones junto al agua, con menús personalizados.' },
