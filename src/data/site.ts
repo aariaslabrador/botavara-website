@@ -24,19 +24,11 @@ export const hours = [
   { days: { es: 'Domingo', en: 'Sunday' }, time: '12:00 – 01:00' },
 ]
 
-// Selección de la carta real (fuente: carta digital Qamarero). No es la carta
-// completa — se amplía a medida que se confirman más categorías y platos.
-export const menuPrices = {
-  parrilla: [
-    { key: 'pan-brasa', price: 1.2 },
-    { key: 'pan-ajo-brasa', price: 1.5 },
-    { key: 'provolone', price: 10 },
-    { key: 'papas-arrugadas', price: 8 },
-    { key: 'morcilla-cebolla', price: 8.5 },
-    { key: 'chorizo-criollo', price: 9.5 },
-  ],
-  cocina: [
-    { key: 'empanada-criolla', price: 4 },
-    { key: 'cachopo', price: 26 },
-  ],
-}
+// Platos destacados (fuente: carta digital Qamarero). Una selección, no la
+// carta completa — el detalle y los precios definitivos están en Qamarero.
+export const menuHighlights = [
+  { key: 'cachopo', price: 26 },
+  { key: 'chorizo-criollo', price: 9.5 },
+  { key: 'provolone', price: 10 },
+  { key: 'empanada-criolla', price: 4 },
+]

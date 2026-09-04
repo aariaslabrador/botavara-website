@@ -34,20 +34,24 @@ const es: Dictionary = {
   menu: {
     eyebrow: 'La carta',
     title: 'Nuestra cocina a la carta',
-    lead: 'Una selección de nuestra carta. La carta completa y actualizada está en nuestra carta digital.',
-    categories: {
-      parrilla: 'Entrantes a la Parrilla',
-      cocina: 'Entrantes de Cocina',
-    },
+    lead: 'Algunos de nuestros platos más pedidos. La carta completa y actualizada está en nuestra carta digital.',
     items: {
-      'pan-brasa': { name: 'Pan a la Brasa' },
-      'pan-ajo-brasa': { name: 'Pan con Ajo a la Brasa' },
-      provolone: { name: 'Provolone', description: 'Queso fundido con tomate natural, jamón y orégano' },
-      'papas-arrugadas': { name: 'Papas Arrugadas', description: 'Al estilo canario' },
-      'morcilla-cebolla': { name: 'Morcilla de Cebolla', description: 'Con patatas fritas' },
-      'chorizo-criollo': { name: 'Chorizo Criollo', description: 'Con salsa chimichurri y patatas fritas' },
-      'empanada-criolla': { name: 'Empanada Criolla', description: 'Empanadilla casera de carne de ternera' },
-      cachopo: { name: 'Cachopo' },
+      cachopo: {
+        name: 'Cachopo',
+        description: 'Dos filetes rellenos de jamón y queso, empanados y fritos al momento. El más pedido de la casa.',
+      },
+      'chorizo-criollo': {
+        name: 'Chorizo Criollo',
+        description: 'A la brasa, con chimichurri casero y patatas fritas. Sabor de asador de siempre.',
+      },
+      provolone: {
+        name: 'Provolone',
+        description: 'Queso fundido a la brasa con tomate natural, jamón y orégano, para compartir en la mesa.',
+      },
+      'empanada-criolla': {
+        name: 'Empanada Criolla',
+        description: 'Empanadilla casera de carne de ternera, receta de toda la vida.',
+      },
     },
     fullMenuCta: 'Ver carta completa',
   },

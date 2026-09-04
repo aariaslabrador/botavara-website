@@ -34,20 +34,24 @@ const en: Dictionary = {
   menu: {
     eyebrow: 'The menu',
     title: 'Our à la carte kitchen',
-    lead: 'A selection from our menu. The full, up-to-date menu is on our digital menu.',
-    categories: {
-      parrilla: 'Chargrilled Starters',
-      cocina: 'Kitchen Starters',
-    },
+    lead: 'A few of our most-ordered dishes. The full, up-to-date menu is on our digital menu.',
     items: {
-      'pan-brasa': { name: 'Chargrilled bread' },
-      'pan-ajo-brasa': { name: 'Chargrilled garlic bread' },
-      provolone: { name: 'Provolone', description: 'Melted cheese with natural tomato, ham and oregano' },
-      'papas-arrugadas': { name: 'Wrinkled potatoes', description: 'Canary Island style' },
-      'morcilla-cebolla': { name: 'Onion blood sausage', description: 'With French fries' },
-      'chorizo-criollo': { name: 'Criollo chorizo', description: 'With chimichurri sauce and fries' },
-      'empanada-criolla': { name: 'Criollo empanada', description: 'Homemade beef turnover' },
-      cachopo: { name: 'Cachopo' },
+      cachopo: {
+        name: 'Cachopo',
+        description: 'Two breaded steaks stuffed with ham and cheese, fried to order. Our most-ordered dish.',
+      },
+      'chorizo-criollo': {
+        name: 'Criollo chorizo',
+        description: 'Chargrilled, with homemade chimichurri and fries. Classic asador flavour.',
+      },
+      provolone: {
+        name: 'Provolone',
+        description: 'Cheese melted over the fire with natural tomato, ham and oregano, made for the table to share.',
+      },
+      'empanada-criolla': {
+        name: 'Criollo empanada',
+        description: 'Homemade beef turnover, an old family recipe.',
+      },
     },
     fullMenuCta: 'See full menu',
   },

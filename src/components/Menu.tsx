@@ -1,8 +1,7 @@
 import Reveal from './Reveal'
-import { menuPrices, site } from '../data/site'
+import HorizonMark from './HorizonMark'
+import { menuHighlights, site } from '../data/site'
 import { useLanguage } from '../i18n/useLanguage'
-
-const categoryOrder = ['parrilla', 'cocina'] as const
 
 export default function Menu() {
   const { t } = useLanguage()
@@ -26,30 +25,31 @@ export default function Menu() {
           </div>
         </Reveal>
 
-        <div className="mt-16 grid gap-x-16 gap-y-14 sm:grid-cols-2">
-          {categoryOrder.map((category, i) => (
-            <Reveal key={category} delay={i * 80}>
-              <h3 className="eyebrow !text-ink">{t.menu.categories[category]}</h3>
-              <ul className="mt-5 divide-y divide-line">
-                {menuPrices[category].map((item) => {
-                  const text = t.menu.items[item.key]
-                  return (
-                    <li key={item.key} className="flex items-start justify-between gap-4 py-3">
-                      <div>
-                        <span className="text-ink-soft">{text?.name}</span>
-                        {text?.description && (
-                          <p className="mt-0.5 text-sm text-ink-soft/60">{text.description}</p>
-                        )}
-                      </div>
-                      <span className="whitespace-nowrap font-display text-lg text-ink">
-                        {item.price.toFixed(2).replace('.', ',')}&nbsp;€
-                      </span>
-                    </li>
-                  )
-                })}
-              </ul>
-            </Reveal>
-          ))}
+        <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {menuHighlights.map((dish, i) => {
+            const text = t.menu.items[dish.key]
+            return (
+              <Reveal key={dish.key} delay={i * 80}>
+                <div className="relative aspect-square overflow-hidden bg-ink">
+                  <HorizonMark
+                    stroke="var(--color-paper)"
+                    className="pointer-events-none absolute inset-0 m-auto h-2/3 w-2/3 opacity-[0.12]"
+                  />
+                </div>
+                <div className="mt-4">
+                  <div className="flex items-baseline justify-between gap-3">
+                    <h3 className="font-display text-lg text-ink">{text?.name}</h3>
+                    <span className="whitespace-nowrap font-display text-ink">
+                      {dish.price.toFixed(2).replace('.', ',')}&nbsp;€
+                    </span>
+                  </div>
+                  {text?.description && (
+                    <p className="mt-1 text-sm leading-relaxed text-ink-soft/70">{text.description}</p>
+                  )}
+                </div>
+              </Reveal>
+            )
+          })}
         </div>
       </div>
     </section>
